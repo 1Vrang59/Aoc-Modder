@@ -1,0 +1,6 @@
+{
+  "name": "aoc-mods",
+  "version": "1.0.0",
+  "description": "Build BepInEx mods for Ages of Conflict (Android via FusionCore, and PC/Steam) from a short prompt. Game files are not included.",
+  "keywords": ["ages-of-conflict", "bepinex", "modding", "unity"]
+}
